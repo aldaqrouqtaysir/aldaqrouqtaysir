@@ -1,6 +1,6 @@
 # Taysir Al Daqrouq
 
-I’m a Computer Science student at United Arab Emirates University. I’m interested in how models behave when the data changes, whether that means forecasting at a new sensor site or testing a vision model on food categories it hasn’t seen before. I also build web apps that make the results easy to try and inspect.
+I’m a Computer Science student at UAE University interested in machine learning and computer vision. I’d be happy to connect with researchers, engineers, and students working in similar fields.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/taysir-al-daqrouq/)
 
